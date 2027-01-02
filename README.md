@@ -182,7 +182,7 @@ rewritten in place by the `commit` job — it is the only part of this file a ru
 and it is rendered from the decision record rather than from model prose.
 
 <!-- git-agent:begin -->
-### As of 2027-01-01T15:06:45.148Z
+### As of 2027-01-02T13:52:28.538Z
 
 **7 to act on**
 
